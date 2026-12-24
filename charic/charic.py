@@ -24,6 +24,9 @@ class InterFace(): #인터페이스 밑에 함수 명을 똑같이 써서 함수
           pass     
      def _3rd_skill(self): #009
           pass
+     def _4th_skill(self): #017
+               pass
+     
      
 class DemonAvenger(InterFace): #부모 클래스에서 상속 된 변수,함수 오버라이딩
 
@@ -42,6 +45,9 @@ class DemonAvenger(InterFace): #부모 클래스에서 상속 된 변수,함수 
           for i in range(4):
                print(f"데미지 {self.damagelist[2]}")
     
+    def _4th_skill(self):  #017
+          for i in range(5):
+               print(f"데미지 {self.damagelist[3]}")     
 
 
 class Lete(InterFace):
@@ -60,6 +66,10 @@ class Lete(InterFace):
           for i in range(4):
                print(f"데미지 {self.damagelist[2]}")
 
+    def _4th_skill(self):  #017
+          for i in range(5):
+               print(f"데미지 {self.damagelist[3]}")                    
+
 
 class Len(InterFace): #011
     def __init__(self): #007
@@ -76,6 +86,10 @@ class Len(InterFace): #011
     def _3rd_skill(self): #009
           for i in range(4):
                print(f"데미지 {self.damagelist[2]}")
+
+    def _4th_skill(self):  #017
+          for i in range(5):
+               print(f"데미지 {self.damagelist[3]}")                    
 
 
 
@@ -95,3 +109,6 @@ class Ark(InterFace): #016
           for i in range(6):
                print(f"데미지 {self.damagelist[2]}")
 
+    def _4th_skill(self):  #017
+          for i in range(5):
+               print(f"데미지 {self.damagelist[3]}")     

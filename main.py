@@ -56,7 +56,8 @@ def main(): #002
                 charic._2nd_skill()
             elif i == 'e':  #009
                 charic._3rd_skill()
-             
+            elif i == 'r':  #017
+                charic._4th_skill() 
             
             elif i == '0':
                 return 0
